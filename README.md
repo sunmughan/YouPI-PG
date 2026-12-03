@@ -533,3 +533,11 @@ Distributed under commercial and sovereign licensing for independent merchant de
 ⭐ **Contributions and feedback are welcome.**
 
 </div>
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
